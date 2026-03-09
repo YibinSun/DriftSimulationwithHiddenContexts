@@ -1,0 +1,12 @@
+dataset,synth,model,n_train,accuracy
+ElecNormNew,real,ARF,45312,0.954
+ElecNormNew,ctabgan,ARF,45312,0.806
+ElecNormNew,ctgan,ARF,45312,0.83
+ElecNormNew,gcw,ARF,45312,0.826
+ElecNormNew,tabddpm,ARF,45312,0.782
+ElecNormNew,tvae,ARF,45312,0.808
+WISDM,real,ARF,5418,0.602
+WISDM,ctgan,ARF,5418,0.678
+WISDM,gcw,ARF,5418,0.71
+WISDM,tabddpm,ARF,5418,0.276
+WISDM,tvae,ARF,5418,0.754
