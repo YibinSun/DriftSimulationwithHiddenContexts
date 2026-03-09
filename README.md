@@ -3,12 +3,12 @@
 Streaming tabular data synthesis and drift simulation framework used for classification and regression experiments.
 
 This repository contains:
-- tabular generators (CTGAN, TVAE, CTAB-GAN, TabDDPM, GCW, etc.)
+- tabular generators (CTGAN, TVAE, CTAB-GAN, TabDDPM, Gaussian Copula, etc.)
 - drift-feature selection (SHAP / Chatterjee)
 - stream construction with abrupt/gradual/incremental/recurrent drift
 - evaluation artifacts and plots used in experiments
 
-## Datasets Included
+## Source Data Included
 
 `House8L`, `WISDM`, `ElecNoreNew`, `superconductivity`
 
